@@ -1,3 +1,9 @@
+python-inflect (7.3.1-2+pexip25u1) pexip-trixie; urgency=medium
+
+  * Prepare Pexip packaging
+
+ -- Mark Hymers <mark.hymers@pexip.com>  Wed, 04 Feb 2026 13:32:23 +0000
+
 python-inflect (7.3.1-2) unstable; urgency=medium
 
   * Team upload.
